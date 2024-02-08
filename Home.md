@@ -6,7 +6,7 @@ Memorias de las prácticas realizadas en la asignatura de **Visión Robótica** 
 Las prácticas realizadas forman parte de la plataforma [Unibotics](https://unibotics.org/).
 
 ## Prácticas
-* Práctica 0: Follow Line.
+* [Práctica 0: Follow Line.](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line)
 
 ## Autor
 Javier Martínez ([jamarma](https://github.com/jamarma))
