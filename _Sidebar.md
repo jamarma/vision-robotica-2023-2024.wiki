@@ -1,0 +1,7 @@
+# :house_with_garden: [Home page](https://github.com/jamarma/vision-robotica-2023-2024/wiki)
+* :pushpin: [Información](https://github.com/jamarma/vision-robotica-2023-2024/wiki#informaci%C3%B3n)
+* :raising_hand_man: [Autor](https://github.com/jamarma/vision-robotica-2023-2024/wiki#autor)
+
+
+## :page_facing_up: Prácticas
+* [P1: Follow Line](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line)
