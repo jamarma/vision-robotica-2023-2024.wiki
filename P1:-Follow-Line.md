@@ -34,13 +34,13 @@ Para saber si el F1 se encuentra circulando en recta o en curva, se ha diseñado
 
 En una **línea recta**, el área del contorno es similar al área del _convex hull_.
 
-En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul.
+En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul, se puede ver que ambos están superpuestos.
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_straight.png)
 
 En una **línea curva**, el área del contorno es diferente al área del _convex hull_.
 
-En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul.
+En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul, se puede ver la diferencia entre ambos contornos.
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_curve.png)
 
