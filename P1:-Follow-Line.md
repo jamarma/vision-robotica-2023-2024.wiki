@@ -6,23 +6,23 @@ El objetivo de la práctica es programar un Fórmula 1 (F1) sigue líneas a part
 
 ## Metodología y objetivos
 
-Para resolver el problema me he propuesto programar 4 controladores PID que manejen la velocidad del F1:
+Para resolver el problema me he propuesto programar **4 controladores PID** que manejen la velocidad del F1:
 * Un controlador PD que maneje velocidad lineal en rectas.
 * Un controlador PD que maneje velocidad angular en rectas.
 * Un controlador PD que maneje velocidad lineal en curvas.
 * Un controlador PD que maneje velocidad angular en curvas.
 
-El error de los controladores vendrá dado por la desviación horizontal del F1 respecto a la línea. Para ello se deberá realizar una detección de la línea.
+El **error de los controladores** vendrá dado por la desviación horizontal del F1 respecto a la línea. Para ello se deberá realizar una **detección de la línea.**
 
-Además, para usar unos controladores u otros dependiendo de si estamos en recta o en curva, se deberá detectar en cada frame si el F1 se encuentra circulando en recta o en curva.
+Además, para usar unos controladores u otros dependiendo de si estamos en recta o en curva, se deberá **detectar** en cada frame si el F1 se encuentra circulando en **recta o en curva.**
 
 ## Detección de la línea
 
-Para detectar la línea se ha realizado un umbralizado siguiendo los siguientes pasos:
-* Convertir el frame a HSV para ser más robustos frente a cambios de iluminación.
-* Filtrar el color rojo del frame para obtener una máscara binaria de la línea.
-* Eliminar ruido de la máscara con una operación morfológica de _erosión+dilatación_.
-* Buscar el contorno de mayor área. Será el contorno que delinee a la línea roja.
+Para detectar la línea se ha realizado un **umbralizado** siguiendo los siguientes pasos:
+* Convertir el frame a **HSV** para ser más robustos frente a cambios de iluminación.
+* **Filtrar el color rojo** del frame para obtener una máscara binaria de la línea.
+* **Eliminar ruido** de la máscara con una operación morfológica de _erosión+dilatación_.
+* Buscar el **contorno de mayor área**. Será el contorno que delinee a la línea roja.
 
 A continuación se muestra la línea detectada con el contorno dibujado en verde.
 
