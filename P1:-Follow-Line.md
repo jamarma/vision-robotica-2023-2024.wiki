@@ -1,6 +1,6 @@
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/portada.png)
 
-# Introducción
+## Introducción
 
 El objetivo de la práctica es programar un Fórmula 1 (F1) sigue líneas a partir de información visual captada por una cámara embarcada.
 
@@ -16,7 +16,7 @@ El error de los controladores vendrá dado por la desviación horizontal del F1 
 
 Además, para usar unos controladores u otros dependiendo de si estamos en recta o en curva, se deberá detectar en cada frame si el F1 se encuentra circulando en recta o en curva.
 
-### Detección de la línea
+## Detección de la línea
 
 Para detectar la línea se ha realizado un umbralizado siguiendo los siguientes pasos:
 * Convertir el frame a HSV para ser más robustos frente a cambios de iluminación.
@@ -24,17 +24,23 @@ Para detectar la línea se ha realizado un umbralizado siguiendo los siguientes 
 * Eliminar ruido de la máscara con una operación morfológica de _erosión+dilatación_.
 * Buscar el contorno de mayor área. Será el contorno que delinee a la línea roja.
 
+A continuación se muestra la línea detectada con el contorno dibujado en verde.
+
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_detection.png)
 
-### Detección de rectas y curvas
+## Detección de rectas y curvas
 
 Para saber si el F1 se encuentra circulando en recta o en curva, se ha diseñado una técnica basada en el _convex hull_ de la línea.
 
-En una línea recta, el área del contorno es similar al área del _convex hull_.
+En una **línea recta**, el área del contorno es similar al área del _convex hull_.
+
+En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul.
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_straight.png)
 
-En una línea curva, el área del contorno es diferente al área del _convex hull_.
+En una **línea curva**, el área del contorno es diferente al área del _convex hull_.
+
+En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul.
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_curve.png)
 
