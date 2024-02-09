@@ -40,7 +40,7 @@ En las siguientes imágenes el contorno de la línea está dibujado en verde y e
 
 En una **línea curva**, el área del contorno es diferente al área del _convex hull_.
 
-En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul, se puede ver la diferencia entre ambos contornos.
+En las siguientes imágenes el contorno de la línea está dibujado en verde y el contorno del _convex hull_ en azul, se puede ver que existe diferencia entre ambos contornos.
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_curve.png)
 
