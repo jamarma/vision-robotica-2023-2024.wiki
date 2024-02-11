@@ -44,3 +44,18 @@ En las siguientes imágenes el contorno de la línea está dibujado en verde y e
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_curve.png)
 
+## Estimación del error
+
+El **error que corrigen** los controladores viene dado por la **diferencia** entre una posición **_x objetivo_** **_(target_x)_** y la posición **_x de la línea_** **_(line_x)_** en la imagen capturada por la cámara del F1.
+
+En mi caso, he decidido que la posición **_line_x_** sea el punto más alejado de la línea detectada. Gracias a esto el F1 tendrá comportamientos menos nerviosos porque el controlador tomará decisiones con la mayor antelación posible. Si elegimos un punto de la línea más cercano, el F1 deberá realizar cambios muy bruscos, sobre todo en las curvas.
+
+En la siguiente imagen se puede ver el punto pintado de azul que se usa como la posición **_line_x_**.
+
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_top_point.png)
+
+La posición **_target_x_** la he obtenido mediante un proceso de calibración. He colocado al coche justo en el centro de la línea y he calculado el valor de **_target_x_** que hace que la diferencia entre **_target_x_** y **_line_x_** sea 0.
+
+En la siguiente imagen se puede observar el error calculado dependiendo de la posición del coche en la pista. Si está justo en el medio de la línea el error es 0. La flecha rosa indica la cantidad de error en píxeles desde **_target_x_** a **_line_x_**.
+
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/error.png)
