@@ -1,10 +1,10 @@
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/portada.png)
 
-## Introducción
+## 1. Introducción
 
 El objetivo de la práctica es programar un Fórmula 1 (F1) sigue líneas a partir de información visual captada por una cámara embarcada.
 
-## Metodología y objetivos
+## 2. Metodología y objetivos
 
 Para resolver el problema me he propuesto programar **4 controladores PID** que manejen la velocidad del F1:
 * Un controlador PD que maneje velocidad lineal en rectas.
@@ -16,7 +16,7 @@ El **error de los controladores** vendrá dado por la desviación horizontal del
 
 Además, para usar unos controladores u otros dependiendo de si estamos en recta o en curva, se deberá **detectar** en cada frame si el F1 se encuentra circulando en **recta o en curva.**
 
-## Detección de la línea
+## 3. Detección de la línea
 
 Para detectar la línea se ha realizado un **umbralizado** siguiendo los siguientes pasos:
 * Convertir el frame a **HSV** para ser más robustos frente a cambios de iluminación.
@@ -28,7 +28,7 @@ A continuación se muestra la línea detectada con el contorno dibujado en verde
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_detection.png)
 
-## Detección de rectas y curvas
+## 4. Detección de rectas y curvas
 
 Para saber si el F1 se encuentra circulando en recta o en curva, se ha diseñado una técnica basada en el _convex hull_ de la línea.
 
@@ -44,7 +44,7 @@ En las siguientes imágenes el contorno de la línea está dibujado en verde y e
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/line_curve.png)
 
-## Estimación del error
+## 5. Estimación del error
 
 El **error que corrigen** los controladores viene dado por la **diferencia** entre una posición **_x objetivo_** **_(target_x)_** y la posición **_x de la línea_** **_(line_x)_** en la imagen capturada por la cámara del F1.
 
@@ -59,3 +59,31 @@ La posición **_target_x_** la he obtenido mediante un proceso de calibración. 
 En la siguiente imagen se puede observar el error calculado dependiendo de la posición del coche en la pista. Si está justo en el medio de la línea el error es 0. La flecha rosa indica la cantidad de error en píxeles desde **_target_x_** a **_line_x_**.
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/error.png)
+
+Sin embargo, siguiendo esta técnica he tenido problemas en las curvas. La posición **_target_x_** no me servía como referencia, la posición **_line_x_** esta muy desviada hacia el lado de la curva y, por lo tanto, cuando el coche estaba encima de la línea el error no era 0. La siguiente imagen muestra un ejemplo.
+
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/error-curve-top-point.png)
+
+Para resolverlo intenté usar un **_target_x_** exclusivo en las curvas, pero no podía estimar ninguno con precisión. Dependiendo de la posición del coche en la curva (entrando en la curva, a mitad de la curva o saliendo de la curva) **_line_x_** tenía una desviación diferente y, por lo tanto, esta no era una solución viable.
+
+### 5.1. Nuevo enfoque
+
+He decidido cambiar la posición **_line_x_** por otra que, cuando está el coche encima de la línea, el error sea mínimo independientemente de la zona del circuito.
+
+La nueva posición **_line_x_** será el centroide de una Region of Interest (ROI) superior del contorno extraído de la línea, dibujado en azul en la siguientes imágenes.
+
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/error-line-roi.png)
+
+Exactamente esa ROI y su centroide, han sido el punto que minimizaba el error respecto a **_target_x_** en cualquier lugar del circuito, ya sea en recta o curva (hacia la derecha y hacia la izquierda) , tal como se puede observar en las imágenes anteriores.
+
+## 6. Resultados
+
+Aquí se muestran los resultados finales de cada una de las versiones programadas.
+
+### 6.1. Versión 1
+
+Se han usado únicamente 2 controladores: un PD para la velocidad angular y un P para la velocidad lineal.
+Se ha usado la técnica descrita en la [Sección 5.1]() para estimar el error de los controladores.
+
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)
+
