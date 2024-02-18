@@ -84,7 +84,7 @@ Aquí se muestran los resultados finales de cada una de las versiones programada
 
 **Tiempo de simulación:** 46 segundos.
 
-Se han usado únicamente 2 controladores: un PD para la velocidad angular y un P para la velocidad lineal.  
+Se han usado únicamente 2 controladores: un PD para la velocidad angular y un P para la velocidad lineal. No se tiene en cuenta si el coche está en recta o en curva.  
 Se ha usado la técnica descrita en la [Sección 5.1](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#51-nuevo-enfoque) para estimar el error de los controladores.
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://www.youtube.com/watch?v=uSGhV0QNEcs)
