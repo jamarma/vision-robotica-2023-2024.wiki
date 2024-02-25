@@ -105,7 +105,7 @@ El problema de esta versión es que el coche se suele pasar de largo cada vez qu
 
 **Tiempo de simulación (1 vuelta):** 39 segundos.
 
-El control de velocidad angular y lineal es el mismo que en la [Versión 2]().
+El control de velocidad angular y lineal es el mismo que en la [Versión 2](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#62-versi%C3%B3n-2).
 
 Se han solucionado los problemas que había al entrar y salir de las curvas. Para ello se ha añadido una fase de desaceleración justo antes de entrar a una curva y una fase de aceleración justo después de salir de una curva. Gracias a esto se ha conseguido un control mucho más robusto y suave del coche. También se usa la fase de aceleración cuando el coche arranca desde parado, así la salida es mucho más estable.
 
