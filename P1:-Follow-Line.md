@@ -114,4 +114,6 @@ El estado STOP hace referencia a cuando el coche está parado, el estado ACCELER
 
 Además, me di cuenta de que a veces fallaba el detector de curvas y rectas. Por ejemplo, para 10 frames consecutivos me podía encontrar las siguientes detecciones: _straight_, _straight_, _straight_, _straight_, _straight_, _straight_, _curve_, _straight_, _straight_, _straight_. La detección de curva en esa situación claramente es errónea. Por culpa de esto muchas veces se me desestabilizaba el coche y no fue sencillo dar con el fallo y la solución. Finalmente, lo que hice fue guardarme la detección de los últimos 5 frames en una cola y utilizar, como detección válida del frame actual, el valor más repetido en la cola. De esta manera consigo ignorar las detecciones erróneas.
 
+El texto verde de la zona inferior izquierda del frame indica el estado en el que se encuentra el código.
+
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/tiwsdsEJHk0)
