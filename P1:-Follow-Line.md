@@ -88,3 +88,30 @@ Se han usado únicamente 2 controladores: un PD para la velocidad angular y un P
 Se ha usado la técnica descrita en la [Sección 5.1](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#51-nuevo-enfoque) para estimar el error de los controladores.
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://www.youtube.com/watch?v=uSGhV0QNEcs)
+
+### 6.2. Versión 2
+
+Se tiene en cuenta si el coche está en recta o curva usando la técnica descrita en la [Sección 4](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#4-detecci%C3%B3n-de-rectas-y-curvas).
+
+Se ha programado un controlador PD para la velocidad angular en las rectas y otro controlador PD para la velocidad angular en las curvas.
+
+Para la velocidad lineal en curvas y rectas, en vez de usar un controlador P o PD se ha usado la función matemática `max_velocity / (1 + abs(angular_velocity))` que depende de la velocidad angular del coche (_angular_velocity_) y una velocidad máxima deseada (_max_velocity_). De esta manera no hace falta ajustar nuevos controladores y además he conseguido una respuesta más suave.
+
+El problema de esta versión es que el coche se suele pasar de largo cada vez que va a entrar a una curva porque viene muy rápido de las rectas y empieza de golpe en funcionamiento el controlador de las curvas. También sale bastante inestable de las curvas cada vez que tiene que coger una nueva recta porque empieza de golpe en funcionamiento el controlador para las rectas.
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/qClztwfs-7g)
+
+### 6.3. Versión 3
+
+**Tiempo de simulación (1 vuelta):** 39 segundos.
+
+El control de velocidad angular y lineal es el mismo que en la [Versión 2]().
+
+Se han solucionado los problemas que había al entrar y salir de las curvas. Para ello se ha añadido una fase de desaceleración justo antes de entrar a una curva y una fase de aceleración justo después de salir de una curva. Gracias a esto se ha conseguido un control mucho más robusto y suave del coche. También se usa la fase de aceleración cuando el coche arranca desde parado, así la salida es mucho más estable.
+
+Esto se ha programado usando una máquina de estados con los estados: STOP, ACCELERATION, DECELERATION, CURVE, STRAIGHT.
+El estado STOP hace referencia a cuando el coche está parado, el estado ACCELERATION incrementa, en cada iteración, 0.5 la velocidad lineal hasta la velocidad máxima deseada y hace uso de los controladores para rectas, el estado DECELERATION decrementa, en cada iteración, 1.2 la velocidad lineal hasta la velocidad mínima deseada y hace uso de los controladores para curvas, el estado STRAIGHT hace uso de los controladores para rectas y el estado CURVE hace uso de los controladores para curvas.
+
+Además, me di cuenta de que a veces fallaba el detector de curvas y rectas. Por ejemplo, para 10 frames consecutivos me podía encontrar las siguientes detecciones: _straight_, _straight_, _straight_, _straight_, _straight_, _straight_, _curve_, _straight_, _straight_, _straight_. La detección de curva en esa situación claramente es errónea. Por culpa de esto muchas veces se me desestabilizaba el coche y no fue sencillo dar con el fallo y la solución. Finalmente, lo que hice fue guardarme la detección de los últimos 5 frames en una cola y utilizar, como detección válida del frame actual, el valor más repetido en la cola. De esta manera consigo ignorar las detecciones erróneas.
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/tiwsdsEJHk0)
