@@ -118,7 +118,7 @@ El texto verde de la zona inferior izquierda del frame indica el estado en el qu
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/tiwsdsEJHk0)
 
-#### Situación sin línea
+#### 6.3.1. Situación sin línea
 
 He añadido un estado más a la máquina de estados para que en caso de no tener una línea a la vista, que se ponga a girar hasta que tenga la línea en el campo de visión y con el menor error posible.
 
@@ -130,14 +130,14 @@ En este otro ejemplo se demuestra que el robot también es capaz de encontrar la
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/VdQ4E1zjQgk)
 
-#### Circuito Nürburgring
+#### 6.3.2. Circuito Nürburgring
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/efF-QzatI-0)
 
-#### Circuito Montmelo
+#### 6.3.3. Circuito Montmelo
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/IaxfjCSIces)
 
-#### Circuito Monteral
+#### 6.3.4. Circuito Monteral
 
 Es un mapa muy grande y no me funcionaba en mi ordenador, iba a tirones el simulador.
