@@ -1,5 +1,35 @@
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/portada.png)
 
+## Índice
+
+[1. Introducción](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#1-introducci%C3%B3n)
+
+[2. Metodología y objetivos](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#2-metodolog%C3%ADa-y-objetivos)
+
+[3. Detección de la línea](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#3-detecci%C3%B3n-de-la-l%C3%ADnea)
+
+[4. Detección de rectas y curvas](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#4-detecci%C3%B3n-de-rectas-y-curvas)
+
+[5. Estimación del error](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#5-estimaci%C3%B3n-del-error)
+
+* [5.1. Nuevo enfoque](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#51-nuevo-enfoque)
+
+[6. Resultados](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#6-resultados)
+
+* [6.1. Versión 1](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#61-versi%C3%B3n-1)
+
+* [6.2. Versión 2](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#62-versi%C3%B3n-2)
+
+* [6.3. Versión 3](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#63-versi%C3%B3n-3)
+
+    * [6.3.1. Situación sin línea](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#631-situaci%C3%B3n-sin-l%C3%ADnea)
+
+    * [6.3.2. Circuito Nürburgring](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#632-circuito-n%C3%BCrburgring)
+
+    * [6.3.3. Circuito Montmelo](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#633-circuito-montmelo)
+
+    * [6.3.4. Circuito Monteral](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#634-circuito-monteral)
+
 ## 1. Introducción
 
 El objetivo de la práctica es programar un Fórmula 1 (F1) sigue líneas a partir de información visual captada por una cámara embarcada.
