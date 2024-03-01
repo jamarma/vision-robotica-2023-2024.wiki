@@ -174,7 +174,7 @@ En este otro ejemplo se demuestra que el coche también es capaz de encontrar la
 
 #### 6.3.3. Circuito Montmelo
 
-[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/IaxfjCSIces)
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/dtGC1ILfiDY)
 
 #### 6.3.4. Circuito Monteral
 
