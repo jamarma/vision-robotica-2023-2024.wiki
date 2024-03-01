@@ -114,12 +114,17 @@ Aquí se muestran los resultados finales de cada una de las versiones programada
 
 **Tiempo de simulación (1 vuelta):** 46 segundos.
 
+**Velocidad máxima: ** 10 m/s
+
 Se han usado únicamente 2 controladores: un PD para la velocidad angular y un P para la velocidad lineal. No se tiene en cuenta si el coche está en recta o en curva.  
 Se ha usado la técnica descrita en la [Sección 5.1](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#51-nuevo-enfoque) para estimar el error de los controladores.
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://www.youtube.com/watch?v=uSGhV0QNEcs)
 
 ### 6.2. Versión 2
+
+**Velocidad máxima en recta: ** 20 m/s
+**Velocidad máxima en curva: ** 15 m/s
 
 Se tiene en cuenta si el coche está en recta o curva usando la técnica descrita en la [Sección 4](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#4-detecci%C3%B3n-de-rectas-y-curvas).
 
@@ -134,6 +139,9 @@ El problema de esta versión es que el coche se suele pasar de largo cada vez qu
 ### 6.3. Versión 3
 
 **Tiempo de simulación (1 vuelta):** 39 segundos.
+
+**Velocidad máxima en recta: ** 20 m/s
+**Velocidad máxima en curva: ** 15 m/s
 
 El control de velocidad angular y lineal es el mismo que en la [Versión 2](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#62-versi%C3%B3n-2).
 
