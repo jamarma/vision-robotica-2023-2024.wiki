@@ -126,7 +126,7 @@ En el siguiente ejemplo el coche se encuentra encima de la línea, pero está gi
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/N_tCu7GMj10)
 
-En este otro ejemplo se demuestra que el robot también es capaz de encontrar la línea y volver a ella de manera estable aunque no esté encima de ella. Gracias al estado de aceleración consigue retomar la línea sin apenas oscilaciones.
+En este otro ejemplo se demuestra que el coche también es capaz de encontrar la línea y volver a ella de manera estable aunque no esté encima de ella. Gracias al estado de aceleración consigue retomar la línea sin apenas oscilaciones.
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/VdQ4E1zjQgk)
 
