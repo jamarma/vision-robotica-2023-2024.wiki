@@ -7,10 +7,10 @@ El objetivo de la práctica es programar un Fórmula 1 (F1) sigue líneas a part
 ## 2. Metodología y objetivos
 
 Para resolver el problema me he propuesto programar **4 controladores PID** que manejen la velocidad del F1:
-* Un controlador PD que maneje velocidad lineal en rectas.
-* Un controlador PD que maneje velocidad angular en rectas.
-* Un controlador PD que maneje velocidad lineal en curvas.
-* Un controlador PD que maneje velocidad angular en curvas.
+* Un controlador que maneje velocidad lineal en rectas.
+* Un controlador que maneje velocidad angular en rectas.
+* Un controlador que maneje velocidad lineal en curvas.
+* Un controlador que maneje velocidad angular en curvas.
 
 El **error de los controladores** vendrá dado por la desviación horizontal del F1 respecto a la línea. Para ello se deberá realizar una **detección de la línea.**
 
@@ -117,3 +117,27 @@ Además, me di cuenta de que a veces fallaba el detector de curvas y rectas. Por
 El texto verde de la zona inferior izquierda del frame indica el estado en el que se encuentra el código.
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/tiwsdsEJHk0)
+
+#### Situación sin línea
+
+He añadido un estado más a la máquina de estados para que en caso de no tener una línea a la vista, que se ponga a girar hasta que tenga la línea en el campo de visión y con el menor error posible.
+
+En el siguiente ejemplo el coche no ve la línea pero está encima de ella.
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/N_tCu7GMj10)
+
+En este otro ejemplo se demuestra que el robot también es capaz de encontrar la línea y volver a ella de manera estable aunque no esté encima de ella. Gracias al estado de aceleración consigue retomar la línea sin apenas oscilaciones.
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/VdQ4E1zjQgk)
+
+#### Circuito Nürburgring
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/efF-QzatI-0)
+
+#### Circuito Montmelo
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/IaxfjCSIces)
+
+#### Circuito Monteral
+
+Es un mapa muy grande y no me funcionaba en mi ordenador, iba a tirones el simulador.
