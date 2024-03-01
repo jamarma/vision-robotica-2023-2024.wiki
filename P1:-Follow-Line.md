@@ -122,7 +122,7 @@ El texto verde de la zona inferior izquierda del frame indica el estado en el qu
 
 He añadido un estado más a la máquina de estados para que en caso de no tener una línea a la vista se ponga a girar hasta que tenga la línea en el campo de visión y que el error sea el mínimo posible.
 
-En el siguiente ejemplo el coche no ve la línea pero está encima de ella.
+En el siguiente ejemplo el coche se encuentra encima de la línea, pero está girado para que no la vea.
 
 [![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P1/banner-video-v1.png)](https://youtu.be/N_tCu7GMj10)
 
