@@ -138,10 +138,10 @@ El problema de esta versión es que el coche se suele pasar de largo cada vez qu
 
 ### 6.3. Versión 3
 
-**Tiempo de simulación (1 vuelta):** 39 segundos.
+> **Tiempo de simulación (1 vuelta):** 39 segundos.
 
-> **Velocidad máxima en recta: ** 20 m/s  
-> **Velocidad máxima en curva: ** 15 m/s
+> **Velocidad máxima en recta:** 20 m/s  
+> **Velocidad máxima en curva:** 15 m/s
 
 El control de velocidad angular y lineal es el mismo que en la [Versión 2](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P1:-Follow-Line#62-versi%C3%B3n-2).
 
