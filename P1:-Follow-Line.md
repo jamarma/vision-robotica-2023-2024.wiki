@@ -36,13 +36,11 @@ El objetivo de la práctica es programar un Fórmula 1 (F1) sigue líneas a part
 
 ## 2. Metodología y objetivos
 
-Para resolver el problema me he propuesto programar **4 controladores PID** que manejen la velocidad del F1:
+Para resolver el problema me he propuesto programar **4 [controladores PID](https://es.wikipedia.org/wiki/Controlador_PID)** que manejen la velocidad del F1:
 * Un controlador que maneje velocidad lineal en rectas.
 * Un controlador que maneje velocidad angular en rectas.
 * Un controlador que maneje velocidad lineal en curvas.
 * Un controlador que maneje velocidad angular en curvas.
-
-![image](https://github.com/jamarma/vision-robotica-2023-2024/assets/60138801/a6acd415-0e02-4fea-867d-43e665059e74)
 
 El **error de los controladores** vendrá dado por la desviación horizontal del F1 respecto a la línea. Para ello se deberá realizar una **detección de la línea.**
 
