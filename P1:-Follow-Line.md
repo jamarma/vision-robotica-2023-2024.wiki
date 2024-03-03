@@ -42,6 +42,8 @@ Para resolver el problema me he propuesto programar **4 controladores PID** que 
 * Un controlador que maneje velocidad lineal en curvas.
 * Un controlador que maneje velocidad angular en curvas.
 
+![image](https://github.com/jamarma/vision-robotica-2023-2024/assets/60138801/a6acd415-0e02-4fea-867d-43e665059e74)
+
 El **error de los controladores** vendrá dado por la desviación horizontal del F1 respecto a la línea. Para ello se deberá realizar una **detección de la línea.**
 
 Además, para usar unos controladores u otros dependiendo de si estamos en recta o en curva, se deberá **detectar** en cada frame si el F1 se encuentra circulando en **recta o en curva.**
