@@ -50,7 +50,7 @@ nuevo_punto = punto1 + (punto2 - punto1) * t
 
 `punto1` y `punto2` son conocidos y variando el parámetro `t` podemos obtener cualquier otro nuevo punto del rayo de retroproyección.
 
-Siguiendo esa ecuación, obtenemos un nuevo punto del rayo y proyectamos los dos que conocemos en la cámara derecha. Esto nos da como resultado dos puntos 2D en el sistema de referencia de la cámara, que posteriormente transformamos a coordenadas de la imagen. Finalmente, con estos dos puntos podemos construir la ecuación de la recta de la línea epipolar. He añadido 2 píxeles por arriba y 2 píxeles por debajo.
+Siguiendo esa ecuación, obtenemos un nuevo punto del rayo y proyectamos los dos que conocemos en la cámara derecha. Esto nos da como resultado dos puntos 2D en el sistema de referencia de la cámara, que posteriormente transformamos a coordenadas de la imagen. Finalmente, con estos dos puntos podemos construir la ecuación de la recta de la línea epipolar.
 
 ```
 m = (y2 - y1) / (x2 - x1)
@@ -65,7 +65,7 @@ A continuación muestro un ejemplo donde en la imagen izquierda se pinta en verd
 
 ## 5. Búsqueda de los puntos homólogos
 
-El punto homólogo en la imagen derecha del punto de interés de la imagen izquierda, se encontrará en la _línea epipolar_. Sin embargo, eso sólo sucedería si las cámaras están calibradas con error 0, cosa que es muy poco probable. Entonces diremos que el punto homólogo se encontrará en la _fraja epipolar_, que no es más que añadir un margen por arriba y por abajo a la _línea epipolar_.
+El punto homólogo en la imagen derecha del punto de interés de la imagen izquierda, se encontrará en la _línea epipolar_. Sin embargo, eso sólo sucedería si las cámaras están calibradas con error 0, cosa que es muy poco probable. Entonces diremos que el punto homólogo se encontrará en la _fraja epipolar_, que no es más que añadir un margen por arriba y por abajo a la _línea epipolar_. He añadido 2 píxeles por arriba y 2 píxeles por debajo.
 
 Para buscar el punto en la _franja epipolar_ he creado un parche de 10x10 píxeles del punto de la imagen izquierda, que compararé con todos los posibles parches de 10x10 píxeles de cada uno de los puntos de la franja epipolar en la imagen derecha.
 
