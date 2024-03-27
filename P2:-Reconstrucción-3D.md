@@ -71,6 +71,6 @@ Llegados a este punto, tenemos dos rayos de retroproyección por cada punto de i
 
 Debido a que las cámaras no están calibradas a la perfección, los rayos podrían no cruzarse en un punto exacto. Por lo tanto, se calcula la línea más corta que une los dos rayos, siendo el punto medio de esta línea la intersección. Para calcular esta línea se ha seguido la explicación de [Paul Bourke](https://paulbourke.net/geometry/pointlineplane/).
 
-![]()
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/3d_lines_intersect.png)
 
 ## 8. Resultado
