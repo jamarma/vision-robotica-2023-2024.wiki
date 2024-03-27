@@ -50,7 +50,7 @@ nuevo_punto = punto1 + (punto2 - punto1) * t
 
 `punto1` y `punto2` son conocidos y variando el parámetro `t` podemos obtener cualquier otro nuevo punto del rayo de retroproyección.
 
-Siguiendo esa ecuación, obtenemos un nuevo punto del rayo y proyectamos los dos que conocemos en la cámara derecha. Esto nos da como resultado dos puntos 2D en el sistema de referencia de la cámara, que posteriormente transformamos a coordenadas de la imagen. Finalmente, con estos dos puntos podemos construir la ecuación de la recta de la línea epipolar.
+Siguiendo esa ecuación, obtenemos un nuevo punto del rayo y proyectamos los dos que conocemos en la cámara derecha. Esto nos da como resultado dos puntos 2D en el sistema de referencia de la cámara, que posteriormente transformamos a coordenadas de la imagen. Finalmente, con estos dos puntos podemos construir la ecuación de la recta de la línea epipolar. He añadido 2 píxeles por arriba y 2 píxeles por debajo.
 
 ```
 m = (y2 - y1) / (x2 - x1)
