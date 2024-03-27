@@ -24,7 +24,7 @@ Se han usado los bordes como puntos de interés de la escena. Para ello se ha ut
 
 La línea epipolar hace referencia a la proyección (en la imagen derecha) del rayo de retroproyección de un píxel de la imagen izquierda.
 
-Partimos de las coordenadas 2D de un píxel en la imagen derecha. En primer lugar convertimos este punto 2D a coordenadas del sistema de referencia de la cámara. Después lo retroproyectamos para obtener un punto 3D del rayo de retroproyección en coordenadas de la escena. Con este punto 3D y el foco de la cámara podemos obtener la ecuación del rayo de retroproyección.
+Partimos de las coordenadas 2D de un píxel en la imagen izquierda. En primer lugar convertimos este punto 2D a coordenadas del sistema de referencia de la cámara. Después lo retroproyectamos para obtener un punto 3D del rayo de retroproyección en coordenadas de la escena. Con este punto 3D y el foco de la cámara podemos obtener la ecuación del rayo de retroproyección.
 
 ```
 nuevo_punto = punto1 + (punto2 - punto1) * t
