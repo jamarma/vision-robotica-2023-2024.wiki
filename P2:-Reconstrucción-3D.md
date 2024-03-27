@@ -67,7 +67,7 @@ Una vez que hemos encontrado el punto homólogo en la imagen derecha, calcularem
 
 ## 7. Intersección de los dos rayos de retroproyección
 
-Llegados a este punto, tenemos dos rayos de retroproyección. Uno para el punto de interés de la imagen izquierda, y otro para su homólogo de la imagen derecha. Calculando la intersección de los dos rayos, obtendremos las coordenadas 3D en el sistema de coordenadas de la escena del punto de interés.
+Llegados a este punto, tenemos dos rayos de retroproyección: uno para el punto de interés de la imagen izquierda y otro para su homólogo de la imagen derecha. Calculando la intersección de los dos rayos, obtendremos las coordenadas 3D en el sistema de coordenadas de la escena del punto de interés.
 
 Debido a que las cámaras no están calibradas a la perfección, los rayos podrían no cruzarse en un punto exacto. Por lo tanto, se calcula la línea más corta que une los dos rayos, siendo el punto medio de esta línea la intersección. Para calcular esta línea se ha seguido la explicación de [Paul Bourke](https://paulbourke.net/geometry/pointlineplane/).
 
