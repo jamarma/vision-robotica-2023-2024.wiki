@@ -73,4 +73,6 @@ Debido a que las cámaras no están calibradas a la perfección, los rayos podr�
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/3d_lines_intersect.png)
 
+Se ha establecido un umbral de longitud de esa línea para descartar puntos erróneos.
+
 ## 8. Resultado
