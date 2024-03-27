@@ -55,7 +55,7 @@ La métrica que he elegido para comparar los parches es la correlación de los c
 
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/correlation.png)
 
-El proceso de búsqueda de puntos homólogos ya está bastante optimizado en cuanto a tiempo de cómputo al usar la hipótesis de que los puntos se encuentran en la _franja epipolar_. Sin embargo, se puede optimizar aún más si usamos la restricción atentiva, que consiste en buscar en los píxeles próximos a lo que podría ser el punto de interés en la _franja epipolar. En nuestro caso no perseguimos una ejecución rápida del algoritmo, por lo tanto no es necesario.
+El proceso de búsqueda de puntos homólogos ya está bastante optimizado en cuanto a tiempo de cómputo al usar la hipótesis de que los puntos se encuentran en la _franja epipolar_. Sin embargo, se puede optimizar aún más si usamos la restricción atentiva, que consiste en buscar en los píxeles próximos a lo que podría ser el punto de interés en la _franja epipolar_. En nuestro caso no perseguimos una ejecución rápida del algoritmo, por lo tanto no es necesario.
 
 A continuación muestro un ejemplo del punto homólogo encontrado para un punto de interés.
 
