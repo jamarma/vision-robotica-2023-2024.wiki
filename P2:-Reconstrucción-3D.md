@@ -1,5 +1,16 @@
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/portada.png)
 
+## Índice
+
+[1. Introducción](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#1-introducci%C3%B3n)
+[2. Metodología y objetivos](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#2-metodolog%C3%ADa-y-objetivos)
+[3. Búsqueda de puntos de interés](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#3-b%C3%BAsqueda-de-puntos-de-inter%C3%A9s)
+[4. Obtención de la línea epipolar](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#4-obtenci%C3%B3n-de-la-l%C3%ADnea-epipolar)
+[5. Búsqueda de los puntos homólogos](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#5-b%C3%BAsqueda-de-los-puntos-hom%C3%B3logos)
+[6. Rayo de retroproyección del punto homólogo](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#6-rayo-de-retroproyecci%C3%B3n-del-punto-hom%C3%B3logo)
+[7. Intersección de los dos rayos de retroproyección](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#7-intersecci%C3%B3n-de-los-dos-rayos-de-retroproyecci%C3%B3n)
+[8. Resultado](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#8-resultado)
+
 ## 1. Introducción
 
 El objetivo de la práctica es reconstruir una escena en 3D a partir de un par estéreo de cámaras.
