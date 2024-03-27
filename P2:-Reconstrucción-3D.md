@@ -94,3 +94,7 @@ Debido a que las cámaras no están calibradas a la perfección, los rayos podr�
 Se ha establecido un umbral de longitud de esa línea para descartar puntos erróneos.
 
 ## 8. Resultado
+
+Reconstrucción 3D con todos los puntos de interés.
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/banner-video.png)](https://www.youtube.com/watch?v=dtGC1ILfiDY)
