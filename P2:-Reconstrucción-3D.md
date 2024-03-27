@@ -49,7 +49,7 @@ A continuación muestro un ejemplo donde en la imagen izquierda se pinta en verd
 
 El punto homólogo en la imagen derecha del punto de interés de la imagen izquierda, se encontrará en la _línea epipolar_. Sin embargo, eso sólo sucedería si las cámaras están calibradas con error 0, cosa que es muy poco probable. Entonces diremos que el punto homólogo se encontrará en la _fraja epipolar_, que no es más que añadir un margen por arriba y por abajo a la _línea epipolar_.
 
-Para buscar el punto en la _franja epipolar_ he creado un parche de 20x20 píxeles del punto de la imagen izquierda, que compararé con todos los posibles parches de 20x20 píxeles de cada uno de los puntos de la franja epipolar en la imagen derecha.
+Para buscar el punto en la _franja epipolar_ he creado un parche de 10x10 píxeles del punto de la imagen izquierda, que compararé con todos los posibles parches de 10x10 píxeles de cada uno de los puntos de la franja epipolar en la imagen derecha.
 
 La métrica que he elegido para comparar los parches es la correlación de los canales H y S. Para ello uso los parches en formato HSV y normalizados entre 0 y 1.
 
