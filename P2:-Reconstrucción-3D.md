@@ -1,3 +1,5 @@
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/portada.png)
+
 ## 1. Introducción
 
 El objetivo de la práctica es reconstruir una escena en 3D a partir de un par estéreo de cámaras.
@@ -61,7 +63,7 @@ A continuación muestro un ejemplo del punto homólogo encontrado para un punto 
 
 ## 6. Rayo de retroproyección del punto homólogo
 
-Una vez que hemos encontrado el punto homólogo en la imagen derecha, calcularemos su rayo de retroproyección. Es seguir los mismos pasos que hicimos en la [Sección 4](). Pasamos el punto 2D de la imagen a coordenadas de la cámara y lo retroproyectamos, lo que nos da como resultado un punto 3D del rayo de retroproyección en coordenadas de la escena. Con este punto y el foco de la cámara ya podemos construir la ecuación del rayo.
+Una vez que hemos encontrado el punto homólogo en la imagen derecha, calcularemos su rayo de retroproyección. Es seguir los mismos pasos que hicimos en la [Sección 4](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P2:-Reconstrucci%C3%B3n-3D#4-obtenci%C3%B3n-de-la-l%C3%ADnea-epipolar). Pasamos el punto 2D de la imagen a coordenadas de la cámara y lo retroproyectamos, lo que nos da como resultado un punto 3D del rayo de retroproyección en coordenadas de la escena. Con este punto y el foco de la cámara ya podemos construir la ecuación del rayo.
 
 ## 7. Intersección de los dos rayos de retroproyección
 
