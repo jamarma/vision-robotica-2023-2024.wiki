@@ -97,4 +97,4 @@ Se ha establecido un umbral de longitud de esa línea para descartar puntos err�
 
 Reconstrucción 3D con todos los puntos de interés.
 
-[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/banner-video.png)](https://www.youtube.com/watch?v=dtGC1ILfiDY)
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P2/banner-video.png)](https://www.youtube.com/watch?v=KryFY6JO7jY)
