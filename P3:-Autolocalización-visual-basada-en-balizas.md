@@ -12,7 +12,7 @@ Para resolver el problema se seguirán los siguientes pasos:
 * Calibrar la cámara.
 * Detectar el marcador Aruco.
 * Calcular la posición y orientación de la cámara respecto del marcador.
-* Representar en 3D la posición y orientación de la cámara respecto del marcador.
+* Representar la posición y orientación de la cámara respecto del marcador.
 
 ## 3. Enviar los frames de la cámara del móvil al ordenador en tiempo real.
 
@@ -53,3 +53,27 @@ Coeficientes de distorsión:
 ```
 
 ## 5. Detectar el marcador Aruco
+
+El marcador Aruco usado como baliza es un marcador 5x5 con ID = 0, generado usando [este generador](https://chev.me/arucogen/).
+
+Para detectar el marcador en los frames se ha usado el objeto `cv2.aruco.ArucoDetector` que, en caso de detección satisfactoria, devuelve una lista con las esquinas de los marcadores detectados y otra lista con los IDs de cada marcador detectado. A continuación se muestra un frame de ejemplo en el que se dibuja el marcador detectado.
+
+![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P3/aruco_detected.png)
+
+## 6. Calcular la posición y orientación de la cámara respecto del marcador
+
+Para calcular la posición y orientación de la cámara respecto del marcador, en primer lugar se han estimado los vectores de rotación y traslación que transforman un punto 3D expresado en el sistema de coordenadas del marcador al sistema de coordenadas de la cámara. Esta estimación se consigue resolviendo el problema Perspective-n-Point (PnP) usando `cv2.solvePnp`. 
+
+Este problema es parecido al problema de calibración. Dados los puntos 3D de las esquinas del marcador en el sistema de referencia del marcador, los puntos 2D de las esquinas detectados en la imagen en el apartado anterior, la matriz de intrínsecos de la cámara y los coeficientes de distorsión, se resuelve un sistema de ecuaciones y se obtienen los vectores de rotación y traslación.
+
+Como hemos dicho, estos vectores transforman un punto desde el sistema de coordenadas del marcador al de la cámara, por lo tanto, transformar un punto desde el sistema de coordenadas de la cámara al del marcador es la transformación inversa. Siguiendo esta teoría podemos obtener la posición de la cámara respecto al marcador. 
+
+## 7. Representar la posición y orientación de la cámara respecto del marcador
+
+Para representar la posición y orientación de la cámara se ha usado una pirámide con su punta en el foco de la cámara. Para dibujar esta pirámide respecto al sistema de coordenadas del marcador se han inicializado los puntos de la pirámide en el sistema de coordenadas de la cámara (esto es [0, 0, 0] la punta de la pirámide) y se le ha aplicado la transformación descrita en el apartado anterior, de esta manera obtenemos los puntos de la pirámide en el sistema de coordenadas del marcador.
+
+Para dibujar la trayectoria 3D de la cámara en los últimos segundos, se ha optado por dibujar una línea que una las posiciones del foco (la punta de la pirámide) en los últimos 100 frames.
+
+## 8. Resultado
+
+[![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P3/banner-video.png)](https://youtu.be/aooE0fitp9U)
