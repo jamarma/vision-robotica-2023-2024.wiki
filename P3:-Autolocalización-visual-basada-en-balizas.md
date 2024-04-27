@@ -1,5 +1,23 @@
 ![](https://github.com/jamarma/vision-robotica-2023-2024/blob/main/wiki/P3/portada.png)
 
+## Índice
+
+[1. Introducción](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#1-introducci%C3%B3n)
+
+[2. Metodología y objetivos](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#2-metodolog%C3%ADa-y-objetivos)
+
+[3. Enviar los frames de la cámara del móvil al ordenador en tiempo real.](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#3-enviar-los-frames-de-la-c%C3%A1mara-del-m%C3%B3vil-al-ordenador-en-tiempo-real)
+
+[4. Calibrar la cámara](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#4-calibrar-la-c%C3%A1mara)
+
+[5. Detectar el marcador Aruco](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#5-detectar-el-marcador-aruco)
+
+[6. Calcular la posición y orientación de la cámara respecto del marcador](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#6-calcular-la-posici%C3%B3n-y-orientaci%C3%B3n-de-la-c%C3%A1mara-respecto-del-marcador)
+
+[7. Representar la posición y orientación de la cámara respecto del marcador](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#7-representar-la-posici%C3%B3n-y-orientaci%C3%B3n-de-la-c%C3%A1mara-respecto-del-marcador)
+
+[8. Resultado](https://github.com/jamarma/vision-robotica-2023-2024/wiki/P3:-Autolocalizaci%C3%B3n-visual-basada-en-balizas#8-resultado)
+
 ## 1. Introducción
 
 El objetivo de la práctica es programar un algoritmo de autolocalización visual basado en balizas que estime la posición de una cámara en tiempo real respecto a una baliza Aruco.
