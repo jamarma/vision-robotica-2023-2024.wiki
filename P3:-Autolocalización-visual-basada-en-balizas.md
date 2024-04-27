@@ -48,7 +48,7 @@ Matriz de intrínsecos:
  [  0.         458.32458625 237.07828866]
  [  0.           0.           1.        ]]
 
-Coeficientes de distorsión
+Coeficientes de distorsión:
 [[ 2.71357738e-01 -2.07556302e+00 -1.52848928e-03  8.12399338e-04 4.69694632e+00]]
 ```
 
