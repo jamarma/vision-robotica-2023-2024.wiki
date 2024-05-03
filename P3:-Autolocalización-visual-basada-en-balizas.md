@@ -80,11 +80,11 @@ Para detectar el marcador en los frames se ha usado el objeto `cv2.aruco.ArucoDe
 
 ## 6. Calcular la posición y orientación de la cámara respecto del marcador
 
-Para calcular la posición y orientación de la cámara respecto del marcador, en primer lugar se han estimado los vectores de rotación y traslación que transforman un punto 3D expresado en el sistema de coordenadas del marcador al sistema de coordenadas de la cámara. Esta estimación se consigue resolviendo el problema Perspective-n-Point (PnP) usando `cv2.solvePnp`. 
+Para calcular la posición y orientación de la cámara respecto del marcador, en primer lugar se han estimado los vectores de rotación y traslación que transforman un punto 3D expresado en el sistema de coordenadas del marcador al sistema de coordenadas de la cámara. Esta estimación se consigue resolviendo el problema Perspective-n-Point (PnP) usando `cv2.solvePnp`.
 
 Este problema es parecido al problema de calibración. Dados los puntos 3D de las esquinas del marcador en el sistema de referencia del marcador, los puntos 2D de las esquinas detectados en la imagen en el apartado anterior, la matriz de intrínsecos de la cámara y los coeficientes de distorsión, se resuelve un sistema de ecuaciones y se obtienen los vectores de rotación y traslación.
 
-Como hemos dicho, estos vectores transforman un punto desde el sistema de coordenadas del marcador al de la cámara, por lo tanto, transformar un punto desde el sistema de coordenadas de la cámara al del marcador es la transformación inversa. Siguiendo esta teoría podemos obtener la posición de la cámara respecto al marcador. 
+Como hemos dicho, estos vectores transforman un punto desde el sistema de coordenadas del marcador al de la cámara, por lo tanto, transformar un punto desde el sistema de coordenadas de la cámara al del marcador es la transformación inversa. Sabemos que la transformación inversa de una matriz de rotación es su transpuesta, y la transformación inversa de un vector de traslación es el vector negado. Siguiendo esta teoría podemos obtener la posición de la cámara respecto al marcador
 
 ## 7. Representar la posición y orientación de la cámara respecto del marcador
 
